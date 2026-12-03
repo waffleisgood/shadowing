@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "days": [
   {
    "day": 1,
@@ -209,6 +209,12 @@
    "publish_date": "2026-12-09",
    "title": "Day 34 · 선택의 이유 풀어 말하기",
    "channel": "Claudia Sulewski"
+  },
+  {
+   "day": 35,
+   "publish_date": "2026-12-10",
+   "title": "Day 35 · 여행·일정 브이로그",
+   "channel": "Alyssa Lenore"
   }
  ]
 }
