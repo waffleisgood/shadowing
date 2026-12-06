@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "days": [
   {
    "day": 1,
@@ -206,15 +206,21 @@
   },
   {
    "day": 34,
-   "publish_date": "2026-12-09",
+   "publish_date": "2026-12-07",
    "title": "Day 34 · 선택의 이유 풀어 말하기",
    "channel": "Claudia Sulewski"
   },
   {
    "day": 35,
-   "publish_date": "2026-12-10",
+   "publish_date": "2026-12-08",
    "title": "Day 35 · 여행·일정 브이로그",
    "channel": "Alyssa Lenore"
+  },
+  {
+   "day": 36,
+   "publish_date": "2026-12-09",
+   "title": "Day 36 · 스몰토크·취미 근황",
+   "channel": "Kelsey Simone"
   }
  ]
 }
