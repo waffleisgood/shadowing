@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "days": [
   {
    "day": 1,
@@ -221,6 +221,36 @@
    "publish_date": "2026-12-09",
    "title": "Day 36 · 스몰토크·취미 근황",
    "channel": "Kelsey Simone"
+  },
+  {
+   "day": 37,
+   "publish_date": "2026-12-10",
+   "title": "Day 37 · 스몰토크·근황",
+   "channel": "Hannah Elise"
+  },
+  {
+   "day": 38,
+   "publish_date": "2026-12-11",
+   "title": "Day 38 · 의견·근황",
+   "channel": "lindseyrem"
+  },
+  {
+   "day": 39,
+   "publish_date": "2026-12-12",
+   "title": "Day 39 · 의견 말하기",
+   "channel": "Jenn Im"
+  },
+  {
+   "day": 40,
+   "publish_date": "2026-12-13",
+   "title": "Day 40 · 근황 업데이트",
+   "channel": "Alyssa Lenore"
+  },
+  {
+   "day": 41,
+   "publish_date": "2026-12-15",
+   "title": "Day 41 · 일·생산성",
+   "channel": "Hannah Elise"
   }
  ]
 }
