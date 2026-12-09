@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "days": [
   {
    "day": 1,
@@ -251,6 +251,12 @@
    "publish_date": "2026-12-15",
    "title": "Day 41 · 일·생산성",
    "channel": "Hannah Elise"
+  },
+  {
+   "day": 42,
+   "publish_date": "2026-12-16",
+   "title": "Day 42 · 일·루틴",
+   "channel": "Kelsey Simone"
   }
  ]
 }
