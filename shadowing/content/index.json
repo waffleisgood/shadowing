@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-16",
  "days": [
   {
    "day": 1,
@@ -251,6 +251,36 @@
    "publish_date": "2026-12-15",
    "title": "Day 41 · 일·생산성",
    "channel": "Hannah Elise"
+  },
+  {
+   "day": 42,
+   "publish_date": "2026-12-16",
+   "title": "Day 42 · 일·루틴",
+   "channel": "Kelsey Simone"
+  },
+  {
+   "day": 43,
+   "publish_date": "2026-12-20",
+   "title": "Day 43 · 생각 풀어 말하기",
+   "channel": "Jenn Im"
+  },
+  {
+   "day": 44,
+   "publish_date": "2026-12-21",
+   "title": "Day 44 · 계획",
+   "channel": "Claudia Sulewski"
+  },
+  {
+   "day": 45,
+   "publish_date": "2026-12-22",
+   "title": "Day 45 · 일·루틴",
+   "channel": "Alyssa Lenore"
+  },
+  {
+   "day": 46,
+   "publish_date": "2026-12-23",
+   "title": "Day 46 · 근황 브이로그",
+   "channel": "lindseyrem"
   }
  ]
 }
